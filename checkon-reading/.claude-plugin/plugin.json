@@ -1,0 +1,9 @@
+{
+  "name": "checkon",
+  "version": "1.1.0",
+  "description": "Practice reading corrected facts and dates in ten fictional conversations. Claude compares six first answers with a written answer key and explains missed corrections. Scoring can vary.",
+  "author": {
+    "name": "Belcore"
+  },
+  "displayName": "CheckOn"
+}
