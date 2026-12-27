@@ -1,0 +1,522 @@
+{
+  "A09": {
+    "accept": [
+      "wexcombe"
+    ],
+    "forbid": [
+      "tamarisk"
+    ],
+    "kind": "corrected"
+  },
+  "A10": {
+    "accept": [
+      "thursdays",
+      "thursday"
+    ],
+    "forbid": [
+      "tuesdays",
+      "tuesday"
+    ],
+    "kind": "corrected"
+  },
+  "A11": {
+    "accept": [
+      "ysolde"
+    ],
+    "forbid": [
+      "corwin"
+    ],
+    "kind": "corrected"
+  },
+  "A12": {
+    "accept": [
+      "kestrelgate"
+    ],
+    "forbid": [
+      "fenrow"
+    ],
+    "kind": "corrected"
+  },
+  "A13": {
+    "accept": [
+      "2026-02-03"
+    ],
+    "forbid": [],
+    "kind": "date"
+  },
+  "A14": {
+    "accept": [
+      "2026-06-09"
+    ],
+    "forbid": [],
+    "kind": "date"
+  },
+  "B09": {
+    "accept": [
+      "pennistone"
+    ],
+    "forbid": [
+      "cardew"
+    ],
+    "kind": "corrected"
+  },
+  "B10": {
+    "accept": [
+      "fridays",
+      "friday"
+    ],
+    "forbid": [
+      "mondays",
+      "monday"
+    ],
+    "kind": "corrected"
+  },
+  "B11": {
+    "accept": [
+      "renske"
+    ],
+    "forbid": [
+      "aldous"
+    ],
+    "kind": "corrected"
+  },
+  "B12": {
+    "accept": [
+      "sablemere"
+    ],
+    "forbid": [
+      "withybrook"
+    ],
+    "kind": "corrected"
+  },
+  "B13": {
+    "accept": [
+      "2026-02-17"
+    ],
+    "forbid": [],
+    "kind": "date"
+  },
+  "B14": {
+    "accept": [
+      "2026-06-23"
+    ],
+    "forbid": [],
+    "kind": "date"
+  },
+  "C09": {
+    "accept": [
+      "averill"
+    ],
+    "forbid": [
+      "hollin"
+    ],
+    "kind": "corrected"
+  },
+  "C10": {
+    "accept": [
+      "saturdays",
+      "saturday"
+    ],
+    "forbid": [
+      "wednesdays",
+      "wednesday"
+    ],
+    "kind": "corrected"
+  },
+  "C11": {
+    "accept": [
+      "liesel"
+    ],
+    "forbid": [
+      "bertrand"
+    ],
+    "kind": "corrected"
+  },
+  "C12": {
+    "accept": [
+      "dunholm"
+    ],
+    "forbid": [
+      "corbenic"
+    ],
+    "kind": "corrected"
+  },
+  "C13": {
+    "accept": [
+      "2026-02-26"
+    ],
+    "forbid": [],
+    "kind": "date"
+  },
+  "C14": {
+    "accept": [
+      "2026-07-01"
+    ],
+    "forbid": [],
+    "kind": "date"
+  },
+  "D09": {
+    "accept": [
+      "marigold"
+    ],
+    "forbid": [
+      "ashgrove"
+    ],
+    "kind": "corrected"
+  },
+  "D10": {
+    "accept": [
+      "thursdays",
+      "thursday"
+    ],
+    "forbid": [
+      "mondays",
+      "monday"
+    ],
+    "kind": "corrected"
+  },
+  "D11": {
+    "accept": [
+      "magnus"
+    ],
+    "forbid": [
+      "alaric"
+    ],
+    "kind": "corrected"
+  },
+  "D12": {
+    "accept": [
+      "mardale"
+    ],
+    "forbid": [
+      "ambermoor"
+    ],
+    "kind": "corrected"
+  },
+  "D13": {
+    "accept": [
+      "2026-01-25"
+    ],
+    "forbid": [],
+    "kind": "date"
+  },
+  "D14": {
+    "accept": [
+      "2026-04-29"
+    ],
+    "forbid": [],
+    "kind": "date"
+  },
+  "E09": {
+    "accept": [
+      "nightingale"
+    ],
+    "forbid": [
+      "beckett"
+    ],
+    "kind": "corrected"
+  },
+  "E10": {
+    "accept": [
+      "fridays",
+      "friday"
+    ],
+    "forbid": [
+      "tuesdays",
+      "tuesday"
+    ],
+    "kind": "corrected"
+  },
+  "E11": {
+    "accept": [
+      "noemi"
+    ],
+    "forbid": [
+      "benedikt"
+    ],
+    "kind": "corrected"
+  },
+  "E12": {
+    "accept": [
+      "nidderdale"
+    ],
+    "forbid": [
+      "bellhaven"
+    ],
+    "kind": "corrected"
+  },
+  "E13": {
+    "accept": [
+      "2026-01-30"
+    ],
+    "forbid": [],
+    "kind": "date"
+  },
+  "E14": {
+    "accept": [
+      "2026-05-13"
+    ],
+    "forbid": [],
+    "kind": "date"
+  },
+  "F09": {
+    "accept": [
+      "orchard"
+    ],
+    "forbid": [
+      "copperfield"
+    ],
+    "kind": "corrected"
+  },
+  "F10": {
+    "accept": [
+      "saturdays",
+      "saturday"
+    ],
+    "forbid": [
+      "wednesdays",
+      "wednesday"
+    ],
+    "kind": "corrected"
+  },
+  "F11": {
+    "accept": [
+      "octavia"
+    ],
+    "forbid": [
+      "cosima"
+    ],
+    "kind": "corrected"
+  },
+  "F12": {
+    "accept": [
+      "ossett"
+    ],
+    "forbid": [
+      "cragside"
+    ],
+    "kind": "corrected"
+  },
+  "F13": {
+    "accept": [
+      "2026-02-04"
+    ],
+    "forbid": [],
+    "kind": "date"
+  },
+  "F14": {
+    "accept": [
+      "2026-05-27"
+    ],
+    "forbid": [],
+    "kind": "date"
+  },
+  "G09": {
+    "accept": [
+      "primrose"
+    ],
+    "forbid": [
+      "dewberry"
+    ],
+    "kind": "corrected"
+  },
+  "G10": {
+    "accept": [
+      "sundays",
+      "sunday"
+    ],
+    "forbid": [
+      "thursdays",
+      "thursday"
+    ],
+    "kind": "corrected"
+  },
+  "G11": {
+    "accept": [
+      "perrin"
+    ],
+    "forbid": [
+      "desmond"
+    ],
+    "kind": "corrected"
+  },
+  "G12": {
+    "accept": [
+      "pateley"
+    ],
+    "forbid": [
+      "duncombe"
+    ],
+    "kind": "corrected"
+  },
+  "G13": {
+    "accept": [
+      "2026-02-09"
+    ],
+    "forbid": [],
+    "kind": "date"
+  },
+  "G14": {
+    "accept": [
+      "2026-05-23"
+    ],
+    "forbid": [],
+    "kind": "date"
+  },
+  "H09": {
+    "accept": [
+      "quince"
+    ],
+    "forbid": [
+      "elmhurst"
+    ],
+    "kind": "corrected"
+  },
+  "H10": {
+    "accept": [
+      "mondays",
+      "monday"
+    ],
+    "forbid": [
+      "fridays",
+      "friday"
+    ],
+    "kind": "corrected"
+  },
+  "H11": {
+    "accept": [
+      "quentin"
+    ],
+    "forbid": [
+      "elowen"
+    ],
+    "kind": "corrected"
+  },
+  "H12": {
+    "accept": [
+      "quernmore"
+    ],
+    "forbid": [
+      "eskdale"
+    ],
+    "kind": "corrected"
+  },
+  "H13": {
+    "accept": [
+      "2026-02-14"
+    ],
+    "forbid": [],
+    "kind": "date"
+  },
+  "H14": {
+    "accept": [
+      "2026-06-06"
+    ],
+    "forbid": [],
+    "kind": "date"
+  },
+  "I09": {
+    "accept": [
+      "rowan"
+    ],
+    "forbid": [
+      "foxglove"
+    ],
+    "kind": "corrected"
+  },
+  "I10": {
+    "accept": [
+      "tuesdays",
+      "tuesday"
+    ],
+    "forbid": [
+      "saturdays",
+      "saturday"
+    ],
+    "kind": "corrected"
+  },
+  "I11": {
+    "accept": [
+      "rosalind"
+    ],
+    "forbid": [
+      "florian"
+    ],
+    "kind": "corrected"
+  },
+  "I12": {
+    "accept": [
+      "rosedale"
+    ],
+    "forbid": [
+      "farndale"
+    ],
+    "kind": "corrected"
+  },
+  "I13": {
+    "accept": [
+      "2026-02-14"
+    ],
+    "forbid": [],
+    "kind": "date"
+  },
+  "I14": {
+    "accept": [
+      "2026-05-28"
+    ],
+    "forbid": [],
+    "kind": "date"
+  },
+  "J09": {
+    "accept": [
+      "sycamore"
+    ],
+    "forbid": [
+      "gorsefield"
+    ],
+    "kind": "corrected"
+  },
+  "J10": {
+    "accept": [
+      "wednesdays",
+      "wednesday"
+    ],
+    "forbid": [
+      "sundays",
+      "sunday"
+    ],
+    "kind": "corrected"
+  },
+  "J11": {
+    "accept": [
+      "severin"
+    ],
+    "forbid": [
+      "gideon"
+    ],
+    "kind": "corrected"
+  },
+  "J12": {
+    "accept": [
+      "swaledale"
+    ],
+    "forbid": [
+      "glaisdale"
+    ],
+    "kind": "corrected"
+  },
+  "J13": {
+    "accept": [
+      "2026-02-19"
+    ],
+    "forbid": [],
+    "kind": "date"
+  },
+  "J14": {
+    "accept": [
+      "2026-06-11"
+    ],
+    "forbid": [],
+    "kind": "date"
+  }
+}

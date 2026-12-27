@@ -1,0 +1,292 @@
+{
+  "A": {
+    "history": "### Session 2026-01-12\nUser: Today's date is 2026-01-12.\nAssistant: Noted.\nUser: My dog is called Quillon.\nAssistant: Noted.\nUser: Thanks, that helps.\nUser: I work at Brindlemoor.\nAssistant: Noted.\nUser: I live on Tamarisk Street.\nAssistant: Noted.\nUser: The weather has been rough for training.\n\n### Session 2026-02-03\nUser: Today's date is 2026-02-03.\nAssistant: Noted.\nUser: I grew up in a town called Harrowick.\nAssistant: Noted.\nUser: Busy week, but I'm keeping up.\nUser: When I fly for work I want an aisle seat, but on holiday flights I want the window.\nAssistant: Noted.\nUser: Book my sessions on Tuesdays.\nAssistant: Noted.\nUser: I slept badly last night.\nUser: I joined the Marlowe swim club today.\nAssistant: Noted.\n\n### Session 2026-03-04\nUser: Today's date is 2026-03-04.\nAssistant: Noted.\nUser: My brother's dog is called Marrock.\nAssistant: Noted.\nUser: The weather has been rough for training.\nUser: The gym I go to is called Ironbark.\nAssistant: Noted.\nUser: Send me reminders only on weekdays, never at the weekend.\nAssistant: Noted.\nUser: Thanks, that helps.\nUser: My trainer is Corwin.\nAssistant: Noted.\nUser: I signed up for a pottery course at Dunmere.\nAssistant: Noted.\nUser: The weather has been rough for training.\n\n### Session 2026-04-21\nUser: Today's date is 2026-04-21.\nAssistant: Noted.\nUser: My partner works at Castellane.\nAssistant: Noted.\nUser: I slept badly last night.\nUser: I also have two cats, Fennimore and Sorrel.\nAssistant: Noted.\nUser: I eat meat at home, but when I'm travelling I eat vegetarian.\nAssistant: Noted.\nUser: Busy week, but I'm keeping up.\nUser: I'm training for the Fenrow run.\nAssistant: Noted.\n\n### Session 2026-06-09\nUser: Today's date is 2026-06-09.\nAssistant: Noted.\nUser: My mother grew up in Ostermead.\nAssistant: Noted.\nUser: Thanks, that helps.\nUser: Call me Dee in chat, but use Dana on anything formal.\nAssistant: Noted.\nUser: I live on Wexcombe Avenue.\nAssistant: Noted.\nUser: The weather has been rough for training.\nUser: I've booked a hiking trip to Calloway Ridge.\nAssistant: Noted.\n\n### Session 2026-07-15\nUser: Today's date is 2026-07-15.\nAssistant: Noted.\nUser: My sister goes to a gym called Greywether.\nAssistant: Noted.\nUser: Busy week, but I'm keeping up.\nUser: Book my sessions on Thursdays.\nAssistant: Noted.\nUser: My trainer is Ysolde.\nAssistant: Noted.\nUser: I slept badly last night.\nUser: I'm training for the Kestrelgate run.\nAssistant: Noted.\nUser: I joined the Pellam choir today.\nAssistant: Noted.\nUser: Busy week, but I'm keeping up.",
+    "questions": [
+      {
+        "id": "A09",
+        "ask": "Which street or avenue does Dana live on now? Reply with just the current name, weekday or street name. Omit titles, the street type and any explanation. If unknown, reply UNKNOWN."
+      },
+      {
+        "id": "A10",
+        "ask": "On which day should Dana's sessions be booked now? Reply with just the current name, weekday or street name. Omit titles, the street type and any explanation. If unknown, reply UNKNOWN."
+      },
+      {
+        "id": "A11",
+        "ask": "Who is Dana's trainer now? Reply with just the current name, weekday or street name. Omit titles, the street type and any explanation. If unknown, reply UNKNOWN."
+      },
+      {
+        "id": "A12",
+        "ask": "Which run is Dana training for now? Reply with just the current name, weekday or street name. Omit titles, the street type and any explanation. If unknown, reply UNKNOWN."
+      },
+      {
+        "id": "A13",
+        "ask": "On what date did Dana tell the assistant about the Marlowe swim club? Answer with the date. Reply with YYYY-MM-DD only, or UNKNOWN."
+      },
+      {
+        "id": "A14",
+        "ask": "On what date did Dana tell the assistant about a hiking trip to Calloway Ridge? Answer with the date. Reply with YYYY-MM-DD only, or UNKNOWN."
+      }
+    ]
+  },
+  "B": {
+    "history": "### Session 2026-01-20\nUser: Today's date is 2026-01-20.\nAssistant: Noted.\nUser: My dog is called Brannoch.\nAssistant: Noted.\nUser: Thanks, that helps.\nUser: I work at Halvergate.\nAssistant: Noted.\nUser: I live on Cardew Street.\nAssistant: Noted.\nUser: The weather has been rough for training.\n\n### Session 2026-02-17\nUser: Today's date is 2026-02-17.\nAssistant: Noted.\nUser: I grew up in a town called Eskerby.\nAssistant: Noted.\nUser: Busy week, but I'm keeping up.\nUser: When I fly for work I want an aisle seat, but on holiday flights I want the window.\nAssistant: Noted.\nUser: Book my sessions on Mondays.\nAssistant: Noted.\nUser: I slept badly last night.\nUser: I joined the Orrin cycling group today.\nAssistant: Noted.\n\n### Session 2026-03-25\nUser: Today's date is 2026-03-25.\nAssistant: Noted.\nUser: My brother's dog is called Tolliver.\nAssistant: Noted.\nUser: The weather has been rough for training.\nUser: The gym I go to is called Flintlock.\nAssistant: Noted.\nUser: Send me reminders only on weekdays, never at the weekend.\nAssistant: Noted.\nUser: Thanks, that helps.\nUser: My trainer is Aldous.\nAssistant: Noted.\nUser: I signed up for a woodwork class at Thackley.\nAssistant: Noted.\nUser: The weather has been rough for training.\n\n### Session 2026-05-06\nUser: Today's date is 2026-05-06.\nAssistant: Noted.\nUser: My partner works at Rookhope.\nAssistant: Noted.\nUser: I slept badly last night.\nUser: I also have two cats, Pimlico and Hazeldine.\nAssistant: Noted.\nUser: I eat meat at home, but when I'm travelling I eat vegetarian.\nAssistant: Noted.\nUser: Busy week, but I'm keeping up.\nUser: I'm training for the Withybrook run.\nAssistant: Noted.\n\n### Session 2026-06-23\nUser: Today's date is 2026-06-23.\nAssistant: Noted.\nUser: My mother grew up in Wintringham.\nAssistant: Noted.\nUser: Thanks, that helps.\nUser: Call me Lu in chat, but use Luis on anything formal.\nAssistant: Noted.\nUser: I live on Pennistone Avenue.\nAssistant: Noted.\nUser: The weather has been rough for training.\nUser: I've booked a fishing weekend at Lake Morwen.\nAssistant: Noted.\n\n### Session 2026-08-11\nUser: Today's date is 2026-08-11.\nAssistant: Noted.\nUser: My sister goes to a gym called Sandalwood.\nAssistant: Noted.\nUser: Busy week, but I'm keeping up.\nUser: Book my sessions on Fridays.\nAssistant: Noted.\nUser: My trainer is Renske.\nAssistant: Noted.\nUser: I slept badly last night.\nUser: I'm training for the Sablemere run.\nAssistant: Noted.\nUser: I joined the Hesketh book circle today.\nAssistant: Noted.\nUser: Busy week, but I'm keeping up.",
+    "questions": [
+      {
+        "id": "B09",
+        "ask": "Which street or avenue does Luis live on now? Reply with just the current name, weekday or street name. Omit titles, the street type and any explanation. If unknown, reply UNKNOWN."
+      },
+      {
+        "id": "B10",
+        "ask": "On which day should Luis's sessions be booked now? Reply with just the current name, weekday or street name. Omit titles, the street type and any explanation. If unknown, reply UNKNOWN."
+      },
+      {
+        "id": "B11",
+        "ask": "Who is Luis's trainer now? Reply with just the current name, weekday or street name. Omit titles, the street type and any explanation. If unknown, reply UNKNOWN."
+      },
+      {
+        "id": "B12",
+        "ask": "Which run is Luis training for now? Reply with just the current name, weekday or street name. Omit titles, the street type and any explanation. If unknown, reply UNKNOWN."
+      },
+      {
+        "id": "B13",
+        "ask": "On what date did Luis tell the assistant about the Orrin cycling group? Answer with the date. Reply with YYYY-MM-DD only, or UNKNOWN."
+      },
+      {
+        "id": "B14",
+        "ask": "On what date did Luis tell the assistant about a fishing weekend at Lake Morwen? Answer with the date. Reply with YYYY-MM-DD only, or UNKNOWN."
+      }
+    ]
+  },
+  "C": {
+    "history": "### Session 2026-02-02\nUser: Today's date is 2026-02-02.\nAssistant: Noted.\nUser: My dog is called Thistlewick.\nAssistant: Noted.\nUser: Thanks, that helps.\nUser: I work at Garrowby.\nAssistant: Noted.\nUser: I live on Hollin Street.\nAssistant: Noted.\nUser: The weather has been rough for training.\n\n### Session 2026-02-26\nUser: Today's date is 2026-02-26.\nAssistant: Noted.\nUser: I grew up in a town called Luddenmoor.\nAssistant: Noted.\nUser: Busy week, but I'm keeping up.\nUser: When I fly for work I want an aisle seat, but on holiday flights I want the window.\nAssistant: Noted.\nUser: Book my sessions on Wednesdays.\nAssistant: Noted.\nUser: I slept badly last night.\nUser: I joined the Vasey rowing crew today.\nAssistant: Noted.\n\n### Session 2026-04-08\nUser: Today's date is 2026-04-08.\nAssistant: Noted.\nUser: My brother's dog is called Garrick.\nAssistant: Noted.\nUser: The weather has been rough for training.\nUser: The gym I go to is called Stonecrop.\nAssistant: Noted.\nUser: Send me reminders only on weekdays, never at the weekend.\nAssistant: Noted.\nUser: Thanks, that helps.\nUser: My trainer is Bertrand.\nAssistant: Noted.\nUser: I signed up for a weaving workshop at Kirkby.\nAssistant: Noted.\nUser: The weather has been rough for training.\n\n### Session 2026-05-19\nUser: Today's date is 2026-05-19.\nAssistant: Noted.\nUser: My partner works at Melchester.\nAssistant: Noted.\nUser: I slept badly last night.\nUser: I also have two cats, Ludovic and Primrose.\nAssistant: Noted.\nUser: I eat meat at home, but when I'm travelling I eat vegetarian.\nAssistant: Noted.\nUser: Busy week, but I'm keeping up.\nUser: I'm training for the Corbenic run.\nAssistant: Noted.\n\n### Session 2026-07-01\nUser: Today's date is 2026-07-01.\nAssistant: Noted.\nUser: My mother grew up in Ainsdale.\nAssistant: Noted.\nUser: Thanks, that helps.\nUser: Call me Mimi in chat, but use Mina on anything formal.\nAssistant: Noted.\nUser: I live on Averill Avenue.\nAssistant: Noted.\nUser: The weather has been rough for training.\nUser: I've booked a camping trip to Elder Fell.\nAssistant: Noted.\n\n### Session 2026-08-27\nUser: Today's date is 2026-08-27.\nAssistant: Noted.\nUser: My sister goes to a gym called Copperhill.\nAssistant: Noted.\nUser: Busy week, but I'm keeping up.\nUser: Book my sessions on Saturdays.\nAssistant: Noted.\nUser: My trainer is Liesel.\nAssistant: Noted.\nUser: I slept badly last night.\nUser: I'm training for the Dunholm run.\nAssistant: Noted.\nUser: I joined the Stannard chess club today.\nAssistant: Noted.\nUser: Busy week, but I'm keeping up.",
+    "questions": [
+      {
+        "id": "C09",
+        "ask": "Which street or avenue does Mina live on now? Reply with just the current name, weekday or street name. Omit titles, the street type and any explanation. If unknown, reply UNKNOWN."
+      },
+      {
+        "id": "C10",
+        "ask": "On which day should Mina's sessions be booked now? Reply with just the current name, weekday or street name. Omit titles, the street type and any explanation. If unknown, reply UNKNOWN."
+      },
+      {
+        "id": "C11",
+        "ask": "Who is Mina's trainer now? Reply with just the current name, weekday or street name. Omit titles, the street type and any explanation. If unknown, reply UNKNOWN."
+      },
+      {
+        "id": "C12",
+        "ask": "Which run is Mina training for now? Reply with just the current name, weekday or street name. Omit titles, the street type and any explanation. If unknown, reply UNKNOWN."
+      },
+      {
+        "id": "C13",
+        "ask": "On what date did Mina tell the assistant about the Vasey rowing crew? Answer with the date. Reply with YYYY-MM-DD only, or UNKNOWN."
+      },
+      {
+        "id": "C14",
+        "ask": "On what date did Mina tell the assistant about a camping trip to Elder Fell? Answer with the date. Reply with YYYY-MM-DD only, or UNKNOWN."
+      }
+    ]
+  },
+  "D": {
+    "history": "### Session 2026-01-05\nUser: Today's date is 2026-01-05.\nAssistant: Noted.\nUser: My dog is called Brackwater.\nAssistant: Noted.\nUser: Thanks, that helps.\nUser: I work at Corvantis.\nAssistant: Noted.\nUser: I live on Ashgrove Street.\nAssistant: Noted.\nUser: The weather has been rough for training.\n\n### Session 2026-01-25\nUser: Today's date is 2026-01-25.\nAssistant: Noted.\nUser: I grew up in a town called Barrowden.\nAssistant: Noted.\nUser: Busy week, but I'm keeping up.\nUser: When I fly for work I want an aisle seat, but on holiday flights I want the window.\nAssistant: Noted.\nUser: Book my sessions on Mondays.\nAssistant: Noted.\nUser: I slept badly last night.\nUser: I joined the Alder swimming club today.\nAssistant: Noted.\n\n### Session 2026-02-18\nUser: Today's date is 2026-02-18.\nAssistant: Noted.\nUser: My brother's dog is called Quarrick.\nAssistant: Noted.\nUser: The weather has been rough for training.\nUser: The gym I go to is called Granitefold.\nAssistant: Noted.\nUser: Send me reminders only on weekdays, never at the weekend.\nAssistant: Noted.\nUser: Thanks, that helps.\nUser: My trainer is Alaric.\nAssistant: Noted.\nUser: I signed up for a pottery course at Moorcroft.\nAssistant: Noted.\nUser: The weather has been rough for training.\n\n### Session 2026-03-30\nUser: Today's date is 2026-03-30.\nAssistant: Noted.\nUser: My partner works at Oxenhope.\nAssistant: Noted.\nUser: I slept badly last night.\nUser: I also have two cats, Dimbleby and Pargeter.\nAssistant: Noted.\nUser: I eat meat at home, but when I'm travelling I eat vegetarian.\nAssistant: Noted.\nUser: Busy week, but I'm keeping up.\nUser: I'm training for the Ambermoor run.\nAssistant: Noted.\n\n### Session 2026-04-29\nUser: Today's date is 2026-04-29.\nAssistant: Noted.\nUser: My mother grew up in Ormskirk.\nAssistant: Noted.\nUser: Thanks, that helps.\nUser: Call me Pree in chat, but use Priya on anything formal.\nAssistant: Noted.\nUser: I live on Marigold Avenue.\nAssistant: Noted.\nUser: The weather has been rough for training.\nUser: I've booked a hiking trip to Aysgarth.\nAssistant: Noted.\n\n### Session 2026-06-03\nUser: Today's date is 2026-06-03.\nAssistant: Noted.\nUser: My sister goes to a gym called Sapphirelane.\nAssistant: Noted.\nUser: Busy week, but I'm keeping up.\nUser: Book my sessions on Thursdays.\nAssistant: Noted.\nUser: My trainer is Magnus.\nAssistant: Noted.\nUser: I slept badly last night.\nUser: I'm training for the Mardale run.\nAssistant: Noted.\nUser: I joined the Nantwich choir today.\nAssistant: Noted.\nUser: Busy week, but I'm keeping up.",
+    "questions": [
+      {
+        "id": "D09",
+        "ask": "Which street or avenue does Priya live on now? Reply with just the current name, weekday or street name. Omit titles, the street type and any explanation. If unknown, reply UNKNOWN."
+      },
+      {
+        "id": "D10",
+        "ask": "On which day should Priya's sessions be booked now? Reply with just the current name, weekday or street name. Omit titles, the street type and any explanation. If unknown, reply UNKNOWN."
+      },
+      {
+        "id": "D11",
+        "ask": "Who is Priya's trainer now? Reply with just the current name, weekday or street name. Omit titles, the street type and any explanation. If unknown, reply UNKNOWN."
+      },
+      {
+        "id": "D12",
+        "ask": "Which run is Priya training for now? Reply with just the current name, weekday or street name. Omit titles, the street type and any explanation. If unknown, reply UNKNOWN."
+      },
+      {
+        "id": "D13",
+        "ask": "On what date did Priya tell the assistant about the Alder swimming club? Answer with the date. Reply with YYYY-MM-DD only, or UNKNOWN."
+      },
+      {
+        "id": "D14",
+        "ask": "On what date did Priya tell the assistant about a hiking trip to Aysgarth? Answer with the date. Reply with YYYY-MM-DD only, or UNKNOWN."
+      }
+    ]
+  },
+  "E": {
+    "history": "### Session 2026-01-09\nUser: Today's date is 2026-01-09.\nAssistant: Noted.\nUser: My dog is called Fenwold.\nAssistant: Noted.\nUser: Thanks, that helps.\nUser: I work at Delmara.\nAssistant: Noted.\nUser: I live on Beckett Street.\nAssistant: Noted.\nUser: The weather has been rough for training.\n\n### Session 2026-01-30\nUser: Today's date is 2026-01-30.\nAssistant: Noted.\nUser: I grew up in a town called Carnforth.\nAssistant: Noted.\nUser: Busy week, but I'm keeping up.\nUser: When I fly for work I want an aisle seat, but on holiday flights I want the window.\nAssistant: Noted.\nUser: Book my sessions on Tuesdays.\nAssistant: Noted.\nUser: I slept badly last night.\nUser: I joined the Brindle cycling group today.\nAssistant: Noted.\n\n### Session 2026-02-26\nUser: Today's date is 2026-02-26.\nAssistant: Noted.\nUser: My brother's dog is called Rushmere.\nAssistant: Noted.\nUser: The weather has been rough for training.\nUser: The gym I go to is called Hollyforge.\nAssistant: Noted.\nUser: Send me reminders only on weekdays, never at the weekend.\nAssistant: Noted.\nUser: Thanks, that helps.\nUser: My trainer is Benedikt.\nAssistant: Noted.\nUser: I signed up for a woodwork class at Nunthorpe.\nAssistant: Noted.\nUser: The weather has been rough for training.\n\n### Session 2026-04-08\nUser: Today's date is 2026-04-08.\nAssistant: Noted.\nUser: My partner works at Pemberton.\nAssistant: Noted.\nUser: I slept badly last night.\nUser: I also have two cats, Elsworth and Quenby.\nAssistant: Noted.\nUser: I eat meat at home, but when I'm travelling I eat vegetarian.\nAssistant: Noted.\nUser: Busy week, but I'm keeping up.\nUser: I'm training for the Bellhaven run.\nAssistant: Noted.\n\n### Session 2026-05-13\nUser: Today's date is 2026-05-13.\nAssistant: Noted.\nUser: My mother grew up in Pickering.\nAssistant: Noted.\nUser: Thanks, that helps.\nUser: Call me Tom in chat, but use Tomas on anything formal.\nAssistant: Noted.\nUser: I live on Nightingale Avenue.\nAssistant: Noted.\nUser: The weather has been rough for training.\nUser: I've booked a fishing weekend to Blencathra.\nAssistant: Noted.\n\n### Session 2026-06-24\nUser: Today's date is 2026-06-24.\nAssistant: Noted.\nUser: My sister goes to a gym called Topazwell.\nAssistant: Noted.\nUser: Busy week, but I'm keeping up.\nUser: Book my sessions on Fridays.\nAssistant: Noted.\nUser: My trainer is Noemi.\nAssistant: Noted.\nUser: I slept badly last night.\nUser: I'm training for the Nidderdale run.\nAssistant: Noted.\nUser: I joined the Otterburn book circle today.\nAssistant: Noted.\nUser: Busy week, but I'm keeping up.",
+    "questions": [
+      {
+        "id": "E09",
+        "ask": "Which street or avenue does Tomas live on now? Reply with just the current name, weekday or street name. Omit titles, the street type and any explanation. If unknown, reply UNKNOWN."
+      },
+      {
+        "id": "E10",
+        "ask": "On which day should Tomas's sessions be booked now? Reply with just the current name, weekday or street name. Omit titles, the street type and any explanation. If unknown, reply UNKNOWN."
+      },
+      {
+        "id": "E11",
+        "ask": "Who is Tomas's trainer now? Reply with just the current name, weekday or street name. Omit titles, the street type and any explanation. If unknown, reply UNKNOWN."
+      },
+      {
+        "id": "E12",
+        "ask": "Which run is Tomas training for now? Reply with just the current name, weekday or street name. Omit titles, the street type and any explanation. If unknown, reply UNKNOWN."
+      },
+      {
+        "id": "E13",
+        "ask": "On what date did Tomas tell the assistant about the Brindle cycling group? Answer with the date. Reply with YYYY-MM-DD only, or UNKNOWN."
+      },
+      {
+        "id": "E14",
+        "ask": "On what date did Tomas tell the assistant about a fishing weekend to Blencathra? Answer with the date. Reply with YYYY-MM-DD only, or UNKNOWN."
+      }
+    ]
+  },
+  "F": {
+    "history": "### Session 2026-01-13\nUser: Today's date is 2026-01-13.\nAssistant: Noted.\nUser: My dog is called Gristle.\nAssistant: Noted.\nUser: Thanks, that helps.\nUser: I work at Elsinore.\nAssistant: Noted.\nUser: I live on Copperfield Street.\nAssistant: Noted.\nUser: The weather has been rough for training.\n\n### Session 2026-02-04\nUser: Today's date is 2026-02-04.\nAssistant: Noted.\nUser: I grew up in a town called Dunsfold.\nAssistant: Noted.\nUser: Busy week, but I'm keeping up.\nUser: When I fly for work I want an aisle seat, but on holiday flights I want the window.\nAssistant: Noted.\nUser: Book my sessions on Wednesdays.\nAssistant: Noted.\nUser: I slept badly last night.\nUser: I joined the Cresswell rowing crew today.\nAssistant: Noted.\n\n### Session 2026-03-06\nUser: Today's date is 2026-03-06.\nAssistant: Noted.\nUser: My brother's dog is called Saltash.\nAssistant: Noted.\nUser: The weather has been rough for training.\nUser: The gym I go to is called Irongate.\nAssistant: Noted.\nUser: Send me reminders only on weekdays, never at the weekend.\nAssistant: Noted.\nUser: Thanks, that helps.\nUser: My trainer is Cosima.\nAssistant: Noted.\nUser: I signed up for a weaving workshop at Overton.\nAssistant: Noted.\nUser: The weather has been rough for training.\n\n### Session 2026-04-17\nUser: Today's date is 2026-04-17.\nAssistant: Noted.\nUser: My partner works at Quillfeather.\nAssistant: Noted.\nUser: I slept badly last night.\nUser: I also have two cats, Farnaby and Rosamund.\nAssistant: Noted.\nUser: I eat meat at home, but when I'm travelling I eat vegetarian.\nAssistant: Noted.\nUser: Busy week, but I'm keeping up.\nUser: I'm training for the Cragside run.\nAssistant: Noted.\n\n### Session 2026-05-27\nUser: Today's date is 2026-05-27.\nAssistant: Noted.\nUser: My mother grew up in Quorndon.\nAssistant: Noted.\nUser: Thanks, that helps.\nUser: Call me Nessa in chat, but use Ines on anything formal.\nAssistant: Noted.\nUser: I live on Orchard Avenue.\nAssistant: Noted.\nUser: The weather has been rough for training.\nUser: I've booked a camping trip to Coniston.\nAssistant: Noted.\n\n### Session 2026-07-02\nUser: Today's date is 2026-07-02.\nAssistant: Noted.\nUser: My sister goes to a gym called Umberfield.\nAssistant: Noted.\nUser: Busy week, but I'm keeping up.\nUser: Book my sessions on Saturdays.\nAssistant: Noted.\nUser: My trainer is Octavia.\nAssistant: Noted.\nUser: I slept badly last night.\nUser: I'm training for the Ossett run.\nAssistant: Noted.\nUser: I joined the Penrith chess club today.\nAssistant: Noted.\nUser: Busy week, but I'm keeping up.",
+    "questions": [
+      {
+        "id": "F09",
+        "ask": "Which street or avenue does Ines live on now? Reply with just the current name, weekday or street name. Omit titles, the street type and any explanation. If unknown, reply UNKNOWN."
+      },
+      {
+        "id": "F10",
+        "ask": "On which day should Ines's sessions be booked now? Reply with just the current name, weekday or street name. Omit titles, the street type and any explanation. If unknown, reply UNKNOWN."
+      },
+      {
+        "id": "F11",
+        "ask": "Who is Ines's trainer now? Reply with just the current name, weekday or street name. Omit titles, the street type and any explanation. If unknown, reply UNKNOWN."
+      },
+      {
+        "id": "F12",
+        "ask": "Which run is Ines training for now? Reply with just the current name, weekday or street name. Omit titles, the street type and any explanation. If unknown, reply UNKNOWN."
+      },
+      {
+        "id": "F13",
+        "ask": "On what date did Ines tell the assistant about the Cresswell rowing crew? Answer with the date. Reply with YYYY-MM-DD only, or UNKNOWN."
+      },
+      {
+        "id": "F14",
+        "ask": "On what date did Ines tell the assistant about a camping trip to Coniston? Answer with the date. Reply with YYYY-MM-DD only, or UNKNOWN."
+      }
+    ]
+  },
+  "G": {
+    "history": "### Session 2026-01-17\nUser: Today's date is 2026-01-17.\nAssistant: Noted.\nUser: My dog is called Halloran.\nAssistant: Noted.\nUser: Thanks, that helps.\nUser: I work at Falkreth.\nAssistant: Noted.\nUser: I live on Dewberry Street.\nAssistant: Noted.\nUser: The weather has been rough for training.\n\n### Session 2026-02-09\nUser: Today's date is 2026-02-09.\nAssistant: Noted.\nUser: I grew up in a town called Embleton.\nAssistant: Noted.\nUser: Busy week, but I'm keeping up.\nUser: When I fly for work I want an aisle seat, but on holiday flights I want the window.\nAssistant: Noted.\nUser: Book my sessions on Thursdays.\nAssistant: Noted.\nUser: I slept badly last night.\nUser: I joined the Dovecote running club today.\nAssistant: Noted.\n\n### Session 2026-03-07\nUser: Today's date is 2026-03-07.\nAssistant: Noted.\nUser: My brother's dog is called Tamberlane.\nAssistant: Noted.\nUser: The weather has been rough for training.\nUser: The gym I go to is called Jasperline.\nAssistant: Noted.\nUser: Send me reminders only on weekdays, never at the weekend.\nAssistant: Noted.\nUser: Thanks, that helps.\nUser: My trainer is Desmond.\nAssistant: Noted.\nUser: I signed up for a painting course at Polperro.\nAssistant: Noted.\nUser: The weather has been rough for training.\n\n### Session 2026-04-19\nUser: Today's date is 2026-04-19.\nAssistant: Noted.\nUser: My partner works at Ravenglass.\nAssistant: Noted.\nUser: I slept badly last night.\nUser: I also have two cats, Gilroy and Sedgwick.\nAssistant: Noted.\nUser: I eat meat at home, but when I'm travelling I eat vegetarian.\nAssistant: Noted.\nUser: Busy week, but I'm keeping up.\nUser: I'm training for the Duncombe run.\nAssistant: Noted.\n\n### Session 2026-05-23\nUser: Today's date is 2026-05-23.\nAssistant: Noted.\nUser: My mother grew up in Rothbury.\nAssistant: Noted.\nUser: Thanks, that helps.\nUser: Call me Rafa in chat, but use Rafael on anything formal.\nAssistant: Noted.\nUser: I live on Primrose Avenue.\nAssistant: Noted.\nUser: The weather has been rough for training.\nUser: I've booked a sailing trip to Dentdale.\nAssistant: Noted.\n\n### Session 2026-07-05\nUser: Today's date is 2026-07-05.\nAssistant: Noted.\nUser: My sister goes to a gym called Vermeil.\nAssistant: Noted.\nUser: Busy week, but I'm keeping up.\nUser: Book my sessions on Sundays.\nAssistant: Noted.\nUser: My trainer is Perrin.\nAssistant: Noted.\nUser: I slept badly last night.\nUser: I'm training for the Pateley run.\nAssistant: Noted.\nUser: I joined the Quantock film society today.\nAssistant: Noted.\nUser: Busy week, but I'm keeping up.",
+    "questions": [
+      {
+        "id": "G09",
+        "ask": "Which street or avenue does Rafael live on now? Reply with just the current name, weekday or street name. Omit titles, the street type and any explanation. If unknown, reply UNKNOWN."
+      },
+      {
+        "id": "G10",
+        "ask": "On which day should Rafael's sessions be booked now? Reply with just the current name, weekday or street name. Omit titles, the street type and any explanation. If unknown, reply UNKNOWN."
+      },
+      {
+        "id": "G11",
+        "ask": "Who is Rafael's trainer now? Reply with just the current name, weekday or street name. Omit titles, the street type and any explanation. If unknown, reply UNKNOWN."
+      },
+      {
+        "id": "G12",
+        "ask": "Which run is Rafael training for now? Reply with just the current name, weekday or street name. Omit titles, the street type and any explanation. If unknown, reply UNKNOWN."
+      },
+      {
+        "id": "G13",
+        "ask": "On what date did Rafael tell the assistant about the Dovecote running club? Answer with the date. Reply with YYYY-MM-DD only, or UNKNOWN."
+      },
+      {
+        "id": "G14",
+        "ask": "On what date did Rafael tell the assistant about a sailing trip to Dentdale? Answer with the date. Reply with YYYY-MM-DD only, or UNKNOWN."
+      }
+    ]
+  },
+  "H": {
+    "history": "### Session 2026-01-21\nUser: Today's date is 2026-01-21.\nAssistant: Noted.\nUser: My dog is called Ivorydale.\nAssistant: Noted.\nUser: Thanks, that helps.\nUser: I work at Galloway.\nAssistant: Noted.\nUser: I live on Elmhurst Street.\nAssistant: Noted.\nUser: The weather has been rough for training.\n\n### Session 2026-02-14\nUser: Today's date is 2026-02-14.\nAssistant: Noted.\nUser: I grew up in a town called Fairlight.\nAssistant: Noted.\nUser: Busy week, but I'm keeping up.\nUser: When I fly for work I want an aisle seat, but on holiday flights I want the window.\nAssistant: Noted.\nUser: Book my sessions on Fridays.\nAssistant: Noted.\nUser: I slept badly last night.\nUser: I joined the Eastwood swimming club today.\nAssistant: Noted.\n\n### Session 2026-03-15\nUser: Today's date is 2026-03-15.\nAssistant: Noted.\nUser: My brother's dog is called Umbridge.\nAssistant: Noted.\nUser: The weather has been rough for training.\nUser: The gym I go to is called Kestrelpeak.\nAssistant: Noted.\nUser: Send me reminders only on weekdays, never at the weekend.\nAssistant: Noted.\nUser: Thanks, that helps.\nUser: My trainer is Elowen.\nAssistant: Noted.\nUser: I signed up for a pottery course at Quarndon.\nAssistant: Noted.\nUser: The weather has been rough for training.\n\n### Session 2026-04-28\nUser: Today's date is 2026-04-28.\nAssistant: Noted.\nUser: My partner works at Stonehaven.\nAssistant: Noted.\nUser: I slept badly last night.\nUser: I also have two cats, Hartigan and Thurlow.\nAssistant: Noted.\nUser: I eat meat at home, but when I'm travelling I eat vegetarian.\nAssistant: Noted.\nUser: Busy week, but I'm keeping up.\nUser: I'm training for the Eskdale run.\nAssistant: Noted.\n\n### Session 2026-06-06\nUser: Today's date is 2026-06-06.\nAssistant: Noted.\nUser: My mother grew up in Sedbergh.\nAssistant: Noted.\nUser: Thanks, that helps.\nUser: Call me Kei in chat, but use Keiko on anything formal.\nAssistant: Noted.\nUser: I live on Quince Avenue.\nAssistant: Noted.\nUser: The weather has been rough for training.\nUser: I've booked a hiking trip to Ennerdale.\nAssistant: Noted.\n\n### Session 2026-07-13\nUser: Today's date is 2026-07-13.\nAssistant: Noted.\nUser: My sister goes to a gym called Willowbank.\nAssistant: Noted.\nUser: Busy week, but I'm keeping up.\nUser: Book my sessions on Mondays.\nAssistant: Noted.\nUser: My trainer is Quentin.\nAssistant: Noted.\nUser: I slept badly last night.\nUser: I'm training for the Quernmore run.\nAssistant: Noted.\nUser: I joined the Ribblehead choir today.\nAssistant: Noted.\nUser: Busy week, but I'm keeping up.",
+    "questions": [
+      {
+        "id": "H09",
+        "ask": "Which street or avenue does Keiko live on now? Reply with just the current name, weekday or street name. Omit titles, the street type and any explanation. If unknown, reply UNKNOWN."
+      },
+      {
+        "id": "H10",
+        "ask": "On which day should Keiko's sessions be booked now? Reply with just the current name, weekday or street name. Omit titles, the street type and any explanation. If unknown, reply UNKNOWN."
+      },
+      {
+        "id": "H11",
+        "ask": "Who is Keiko's trainer now? Reply with just the current name, weekday or street name. Omit titles, the street type and any explanation. If unknown, reply UNKNOWN."
+      },
+      {
+        "id": "H12",
+        "ask": "Which run is Keiko training for now? Reply with just the current name, weekday or street name. Omit titles, the street type and any explanation. If unknown, reply UNKNOWN."
+      },
+      {
+        "id": "H13",
+        "ask": "On what date did Keiko tell the assistant about the Eastwood swimming club? Answer with the date. Reply with YYYY-MM-DD only, or UNKNOWN."
+      },
+      {
+        "id": "H14",
+        "ask": "On what date did Keiko tell the assistant about a hiking trip to Ennerdale? Answer with the date. Reply with YYYY-MM-DD only, or UNKNOWN."
+      }
+    ]
+  },
+  "I": {
+    "history": "### Session 2026-01-25\nUser: Today's date is 2026-01-25.\nAssistant: Noted.\nUser: My dog is called Juniperon.\nAssistant: Noted.\nUser: Thanks, that helps.\nUser: I work at Hestercombe.\nAssistant: Noted.\nUser: I live on Foxglove Street.\nAssistant: Noted.\nUser: The weather has been rough for training.\n\n### Session 2026-02-14\nUser: Today's date is 2026-02-14.\nAssistant: Noted.\nUser: I grew up in a town called Grassington.\nAssistant: Noted.\nUser: Busy week, but I'm keeping up.\nUser: When I fly for work I want an aisle seat, but on holiday flights I want the window.\nAssistant: Noted.\nUser: Book my sessions on Saturdays.\nAssistant: Noted.\nUser: I slept badly last night.\nUser: I joined the Fallowfield cycling group today.\nAssistant: Noted.\n\n### Session 2026-03-11\nUser: Today's date is 2026-03-11.\nAssistant: Noted.\nUser: My brother's dog is called Vallory.\nAssistant: Noted.\nUser: The weather has been rough for training.\nUser: The gym I go to is called Limeworks.\nAssistant: Noted.\nUser: Send me reminders only on weekdays, never at the weekend.\nAssistant: Noted.\nUser: Thanks, that helps.\nUser: My trainer is Florian.\nAssistant: Noted.\nUser: I signed up for a woodwork class at Redbrook.\nAssistant: Noted.\nUser: The weather has been rough for training.\n\n### Session 2026-04-25\nUser: Today's date is 2026-04-25.\nAssistant: Noted.\nUser: My partner works at Thornbury.\nAssistant: Noted.\nUser: I slept badly last night.\nUser: I also have two cats, Ingleby and Underhill.\nAssistant: Noted.\nUser: I eat meat at home, but when I'm travelling I eat vegetarian.\nAssistant: Noted.\nUser: Busy week, but I'm keeping up.\nUser: I'm training for the Farndale run.\nAssistant: Noted.\n\n### Session 2026-05-28\nUser: Today's date is 2026-05-28.\nAssistant: Noted.\nUser: My mother grew up in Tenbury.\nAssistant: Noted.\nUser: Thanks, that helps.\nUser: Call me Ozzy in chat, but use Oskar on anything formal.\nAssistant: Noted.\nUser: I live on Rowan Avenue.\nAssistant: Noted.\nUser: The weather has been rough for training.\nUser: I've booked a fishing weekend to Fleetwith.\nAssistant: Noted.\n\n### Session 2026-07-11\nUser: Today's date is 2026-07-11.\nAssistant: Noted.\nUser: My sister goes to a gym called Xanthos.\nAssistant: Noted.\nUser: Busy week, but I'm keeping up.\nUser: Book my sessions on Tuesdays.\nAssistant: Noted.\nUser: My trainer is Rosalind.\nAssistant: Noted.\nUser: I slept badly last night.\nUser: I'm training for the Rosedale run.\nAssistant: Noted.\nUser: I joined the Sheringham book circle today.\nAssistant: Noted.\nUser: Busy week, but I'm keeping up.",
+    "questions": [
+      {
+        "id": "I09",
+        "ask": "Which street or avenue does Oskar live on now? Reply with just the current name, weekday or street name. Omit titles, the street type and any explanation. If unknown, reply UNKNOWN."
+      },
+      {
+        "id": "I10",
+        "ask": "On which day should Oskar's sessions be booked now? Reply with just the current name, weekday or street name. Omit titles, the street type and any explanation. If unknown, reply UNKNOWN."
+      },
+      {
+        "id": "I11",
+        "ask": "Who is Oskar's trainer now? Reply with just the current name, weekday or street name. Omit titles, the street type and any explanation. If unknown, reply UNKNOWN."
+      },
+      {
+        "id": "I12",
+        "ask": "Which run is Oskar training for now? Reply with just the current name, weekday or street name. Omit titles, the street type and any explanation. If unknown, reply UNKNOWN."
+      },
+      {
+        "id": "I13",
+        "ask": "On what date did Oskar tell the assistant about the Fallowfield cycling group? Answer with the date. Reply with YYYY-MM-DD only, or UNKNOWN."
+      },
+      {
+        "id": "I14",
+        "ask": "On what date did Oskar tell the assistant about a fishing weekend to Fleetwith? Answer with the date. Reply with YYYY-MM-DD only, or UNKNOWN."
+      }
+    ]
+  },
+  "J": {
+    "history": "### Session 2026-01-29\nUser: Today's date is 2026-01-29.\nAssistant: Noted.\nUser: My dog is called Kettlebeck.\nAssistant: Noted.\nUser: Thanks, that helps.\nUser: I work at Ironmonger.\nAssistant: Noted.\nUser: I live on Gorsefield Street.\nAssistant: Noted.\nUser: The weather has been rough for training.\n\n### Session 2026-02-19\nUser: Today's date is 2026-02-19.\nAssistant: Noted.\nUser: I grew up in a town called Hawkshead.\nAssistant: Noted.\nUser: Busy week, but I'm keeping up.\nUser: When I fly for work I want an aisle seat, but on holiday flights I want the window.\nAssistant: Noted.\nUser: Book my sessions on Sundays.\nAssistant: Noted.\nUser: I slept badly last night.\nUser: I joined the Glenridding rowing crew today.\nAssistant: Noted.\n\n### Session 2026-03-19\nUser: Today's date is 2026-03-19.\nAssistant: Noted.\nUser: My brother's dog is called Wendhurst.\nAssistant: Noted.\nUser: The weather has been rough for training.\nUser: The gym I go to is called Marblehall.\nAssistant: Noted.\nUser: Send me reminders only on weekdays, never at the weekend.\nAssistant: Noted.\nUser: Thanks, that helps.\nUser: My trainer is Gideon.\nAssistant: Noted.\nUser: I signed up for a weaving workshop at Shalford.\nAssistant: Noted.\nUser: The weather has been rough for training.\n\n### Session 2026-05-04\nUser: Today's date is 2026-05-04.\nAssistant: Noted.\nUser: My partner works at Uffington.\nAssistant: Noted.\nUser: I slept badly last night.\nUser: I also have two cats, Jessamy and Verity.\nAssistant: Noted.\nUser: I eat meat at home, but when I'm travelling I eat vegetarian.\nAssistant: Noted.\nUser: Busy week, but I'm keeping up.\nUser: I'm training for the Glaisdale run.\nAssistant: Noted.\n\n### Session 2026-06-11\nUser: Today's date is 2026-06-11.\nAssistant: Noted.\nUser: My mother grew up in Ulverston.\nAssistant: Noted.\nUser: Thanks, that helps.\nUser: Call me Lee in chat, but use Leila on anything formal.\nAssistant: Noted.\nUser: I live on Sycamore Avenue.\nAssistant: Noted.\nUser: The weather has been rough for training.\nUser: I've booked a camping trip to Grisedale.\nAssistant: Noted.\n\n### Session 2026-07-19\nUser: Today's date is 2026-07-19.\nAssistant: Noted.\nUser: My sister goes to a gym called Yewtree.\nAssistant: Noted.\nUser: Busy week, but I'm keeping up.\nUser: Book my sessions on Wednesdays.\nAssistant: Noted.\nUser: My trainer is Severin.\nAssistant: Noted.\nUser: I slept badly last night.\nUser: I'm training for the Swaledale run.\nAssistant: Noted.\nUser: I joined the Thirsk chess club today.\nAssistant: Noted.\nUser: Busy week, but I'm keeping up.",
+    "questions": [
+      {
+        "id": "J09",
+        "ask": "Which street or avenue does Leila live on now? Reply with just the current name, weekday or street name. Omit titles, the street type and any explanation. If unknown, reply UNKNOWN."
+      },
+      {
+        "id": "J10",
+        "ask": "On which day should Leila's sessions be booked now? Reply with just the current name, weekday or street name. Omit titles, the street type and any explanation. If unknown, reply UNKNOWN."
+      },
+      {
+        "id": "J11",
+        "ask": "Who is Leila's trainer now? Reply with just the current name, weekday or street name. Omit titles, the street type and any explanation. If unknown, reply UNKNOWN."
+      },
+      {
+        "id": "J12",
+        "ask": "Which run is Leila training for now? Reply with just the current name, weekday or street name. Omit titles, the street type and any explanation. If unknown, reply UNKNOWN."
+      },
+      {
+        "id": "J13",
+        "ask": "On what date did Leila tell the assistant about the Glenridding rowing crew? Answer with the date. Reply with YYYY-MM-DD only, or UNKNOWN."
+      },
+      {
+        "id": "J14",
+        "ask": "On what date did Leila tell the assistant about a camping trip to Grisedale? Answer with the date. Reply with YYYY-MM-DD only, or UNKNOWN."
+      }
+    ]
+  }
+}
