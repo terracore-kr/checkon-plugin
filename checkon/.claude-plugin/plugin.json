@@ -1,0 +1,9 @@
+{
+  "name": "checkon",
+  "version": "1.0.1",
+  "description": "Check dates and corrected facts in six questions. See which answers used an earlier value. Includes ten fictional English conversations and a built-in scorer.",
+  "author": {
+    "name": "Belcore"
+  },
+  "displayName": "CheckOn"
+}
